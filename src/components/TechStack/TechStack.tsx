@@ -17,25 +17,6 @@ export default function TechStack() {
             <li className={css.techStack_item}>n8n</li>
             <li className={css.techStack_item}>OpenAI</li>
           </ul>
-
-          <ul className={css.techStack_amount}>
-            <li className={css.amount}>
-              3+<br></br>
-              <span className={css.span_amount}>Projects</span>
-            </li>
-            <li className={css.amount}>
-              4+<br></br>
-              <span className={css.span_amount}>AI workflows</span>
-            </li>
-            <li className={css.amount}>
-              10+<br></br>
-              <span className={css.span_amount}>Technologies</span>
-            </li>
-            <li className={css.amount}>
-              ∞<br></br>
-              <span className={css.span_amount}>Ideas</span>
-            </li>
-          </ul>
         </div>
       </div>
     </section>

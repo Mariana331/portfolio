@@ -3,7 +3,7 @@
 }
 
 .techStack_container {
-  padding: 40px 0 160px;
+  padding: 40px 0 21px;
 }
 
 .techStack_text {
@@ -72,7 +72,7 @@
 
 @media screen and (min-width: 768px) {
   .techStack_container {
-    padding: 45px 0 145px;
+    padding: 45px 0 33px;
   }
 
   .techStack_title {
@@ -88,21 +88,11 @@
   .techStack_item {
     width: 155px;
   }
-
-  .techStack_amount {
-    max-width: 704px;
-    padding: 30px 0 58px;
-  }
-
-  .amount {
-    font-size: 32px;
-    width: 350px;
-  }
 }
 
 @media screen and (min-width: 1240px) {
   .techStack_container {
-    padding: 54px 0 190px;
+    padding: 54px 0 74px;
   }
 
   .techStack_text {
@@ -118,7 +108,6 @@
     column-gap: 0;
     row-gap: 0;
     justify-content: space-between;
-    padding-bottom: 85px;
   }
 
   .techStack_item {
