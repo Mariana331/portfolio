@@ -34,13 +34,22 @@
   font-family: var(--font-family);
   font-weight: 500;
   font-size: 9px;
-  text-align: center;
   color: #5c524a;
   background: #fffdf9;
   border: 1px solid rgba(232, 219, 209, 0.8);
   border-radius: 999px;
   padding: 11px;
   width: 170px;
+  gap: 7px;
+  display: flex;
+  align-items: center;
+}
+
+.icon_tech {
+  width: 10px;
+  height: 10px;
+  justify-content: center;
+  align-items: center;
 }
 
 .techStack_amount {
@@ -88,6 +97,11 @@
   .techStack_item {
     width: 155px;
   }
+
+  .icon_tech {
+    width: 15px;
+    height: 15px;
+  }
 }
 
 @media screen and (min-width: 1240px) {
@@ -111,7 +125,7 @@
   }
 
   .techStack_item {
-    width: 135px;
+    width: 125px;
   }
 
   .techStack_amount {
@@ -121,5 +135,10 @@
   .amount {
     font-size: 38px;
     width: 259px;
+  }
+
+  .icon_tech {
+    width: 25px;
+    height: 25px;
   }
 }

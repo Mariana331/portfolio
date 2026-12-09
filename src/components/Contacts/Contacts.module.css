@@ -69,7 +69,6 @@
 .form {
   display: flex;
   flex-direction: column;
-  max-width: 350px;
 }
 
 .input_top {
@@ -85,13 +84,22 @@
   margin-bottom: 8px;
 }
 
+.form_input {
+  height: 44px;
+}
+
 .form_input,
 .form_text {
   margin-bottom: 21px;
   background: #fff;
   border: 1px solid #e8ded6;
   border-radius: 10px;
-  max-height: 44px;
+  padding: 16px;
+}
+
+.form_text {
+  resize: none;
+  height: 70px;
 }
 
 .input::placeholder {
@@ -99,6 +107,10 @@
   font-size: 14px;
   line-height: 129%;
   letter-spacing: -0.03em;
+  color: rgba(38, 38, 38, 0.5);
+}
+
+.form_text::placeholder {
   color: rgba(38, 38, 38, 0.5);
 }
 
@@ -128,13 +140,13 @@
   color: #716963;
 }
 
-@media screen and(min-with: 768px) {
+@media screen and (min-width: 768px) {
   .contacts_container {
     padding: 50px 0;
   }
 
   .top_container {
-    gap: 38px;
+    justify-content: space-between;
     flex-direction: row;
   }
 
@@ -151,15 +163,11 @@
   }
 
   .form {
-    max-width: 300px;
-  }
-
-  .input_top {
-    flex-direction: row;
+    width: 300px;
   }
 }
 
-@media screen and(min-with: 1240px) {
+@media screen and (min-width: 1240px) {
   .contacts_container {
     padding: 72px 0;
   }
@@ -177,7 +185,6 @@
   }
   .top_title {
     font-size: 42px;
-    max-width: 430px;
   }
 
   .top_text {
@@ -195,7 +202,7 @@
   }
 
   .form {
-    max-width: 460px;
+    width: 460px;
   }
 
   .form_label {

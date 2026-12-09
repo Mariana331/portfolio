@@ -23,27 +23,25 @@ export default function Contacts() {
               </div>
             </div>
             <form className={css.form}>
-              <div className={css.input_top}>
-                <label className={css.form_label} htmlFor="name">
-                  Your name
-                </label>
-                <input
-                  className={css.form_input}
-                  type="text"
-                  id="name"
-                  name="name"
-                />
+              <label className={css.form_label} htmlFor="name">
+                Your name
+              </label>
+              <input
+                className={css.form_input}
+                type="text"
+                id="name"
+                name="name"
+              />
 
-                <label className={css.form_label} htmlFor="email">
-                  Email address
-                </label>
-                <input
-                  className={css.form_input}
-                  type="email"
-                  id="email"
-                  name="email"
-                />
-              </div>
+              <label className={css.form_label} htmlFor="email">
+                Email address
+              </label>
+              <input
+                className={css.form_input}
+                type="email"
+                id="email"
+                name="email"
+              />
 
               <label className={css.form_label} htmlFor="subject">
                 Subject
