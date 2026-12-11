@@ -23,44 +23,36 @@ export default function Contacts() {
               </div>
             </div>
             <form className={css.form}>
-              <label className={css.form_label} htmlFor="name">
-                Your name
-              </label>
               <input
                 className={css.form_input}
                 type="text"
                 id="name"
                 name="name"
+                placeholder="your name"
               />
 
-              <label className={css.form_label} htmlFor="email">
-                Email address
-              </label>
               <input
                 className={css.form_input}
                 type="email"
                 id="email"
                 name="email"
+                placeholder="email address"
               />
 
-              <label className={css.form_label} htmlFor="subject">
-                Subject
-              </label>
               <input
                 className={css.form_input}
                 type="text"
                 id="subject"
                 name="subject"
+                placeholder="subject"
               />
 
-              <label className={css.form_label} htmlFor="message">
-                Your message
-              </label>
               <textarea
                 className={css.form_text}
                 id="message"
                 name="message"
                 rows={6}
+                placeholder="your message"
               ></textarea>
               <div className={css.form_box}>
                 <button className={css.form_btn}>Send message</button>
@@ -69,7 +61,12 @@ export default function Contacts() {
                 </p>
               </div>
             </form>
+            <div className={css.wrapper_contacts}></div>
           </div>
+        </div>
+        <div className={css.last_box}>
+          <p className={css.last}>© 2024 Mariana Koval. All rights reserved.</p>
+          <p className={css.last}>Designed & built with ♡</p>
         </div>
       </div>
     </section>
