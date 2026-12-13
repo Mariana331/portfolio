@@ -7,7 +7,12 @@ export default function AboutMe() {
         <div className={css.about_container}>
           <div className={css.about_top}>
             <p className={css.about_text}>• ABOUT ME</p>
-            <h2 className={css.about_title}>A little about me</h2>
+            <div className={css.about_heart_big}>
+              <h2 className={css.about_title}>A little about me</h2>
+              <svg className={css.about_heart}>
+                <use href="/sprite.svg#icon-heart-outline"></use>
+              </svg>
+            </div>
             <p className={css.about_description}>
               I&apos;m a Full-Stack Developer and AI Automation Engineer who
               loves combining code, creativity and AI to build useful and

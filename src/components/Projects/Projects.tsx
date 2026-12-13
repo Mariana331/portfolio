@@ -7,7 +7,12 @@ export function Projects() {
       <div className="container">
         <div className={css.projects_container}>
           <p className={css.projects_text}>• MY PROJECTS</p>
-          <h2 className={css.projects_title}>Things I&apos;ve built</h2>
+          <div className={css.project_heart}>
+            <h2 className={css.projects_title}>Things I&apos;ve built</h2>
+            <svg className={css.project_heart_icon}>
+              <use href="/sprite.svg#icon-heart-outline"></use>
+            </svg>
+          </div>
           <ul className={css.projects_list}>
             <li className={css.project_item_one}>
               <h3 className={css.item_title}>DriveSafely</h3>

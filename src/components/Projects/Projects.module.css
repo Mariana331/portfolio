@@ -10,12 +10,24 @@
   margin-bottom: 18px;
 }
 
+.project_heart {
+  display: flex;
+  gap: 90px;
+  margin-bottom: 19px;
+}
+
+.project_heart_icon {
+  rotate: 14deg;
+  color: #cfb09e;
+  width: 30px;
+  height: 30px;
+}
+
 .projects_title {
   font-family: var(--second-family);
   font-weight: 500;
   font-size: 34px;
   color: #3b3531;
-  margin-bottom: 19px;
 }
 
 .projects_list {
@@ -98,9 +110,12 @@
     padding: 45px 0 35px;
   }
 
+  .project_heart {
+    margin-bottom: 16px;
+  }
+
   .projects_title {
     font-size: 36px;
-    margin-bottom: 16px;
   }
 
   .project_item_one {
@@ -117,9 +132,12 @@
     font-size: 10px;
   }
 
+  .project_heart {
+    margin-bottom: 23px;
+  }
+
   .projects_title {
     font-size: 42px;
-    margin-bottom: 23px;
   }
 
   .project_item_one {

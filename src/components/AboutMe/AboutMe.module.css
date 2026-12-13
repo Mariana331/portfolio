@@ -6,6 +6,11 @@
   margin: 0 auto;
   padding: 40px 0;
 }
+.about_heart_big {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+}
 
 .about_text {
   font-weight: 700;
@@ -19,8 +24,14 @@
   font-weight: 500;
   font-size: 34px;
   color: #3b3531;
-  margin-bottom: 9px;
   font-family: var(--second-family);
+}
+
+.about_heart {
+  rotate: 14deg;
+  color: #cfb09e;
+  width: 30px;
+  height: 30px;
 }
 
 .about_description {
@@ -94,6 +105,11 @@
     padding: 45px 0;
   }
 
+  .about_heart_big {
+    justify-content: flex-start;
+    gap: 86px;
+  }
+
   .about_description,
   .about_description_two {
     max-width: 330px;
@@ -112,7 +128,7 @@
   .list_two,
   .list_three {
     border-radius: 22px;
-    padding: 50px 20px 157px;
+    padding: 50px 20px 57px;
   }
 
   .list_title {
@@ -132,9 +148,14 @@
     font-size: 10px;
   }
 
+  .about_heart_big {
+    margin-bottom: 23px;
+    justify-content: space-between;
+    gap: 0;
+  }
+
   .about_title {
     font-size: 40px;
-    margin-bottom: 23px;
   }
 
   .about_description {
@@ -176,7 +197,7 @@
   .list_one,
   .list_two,
   .list_three {
-    padding: 25px 25px 185px;
+    padding: 25px 25px 85px;
     border-radius: 24px;
   }
 
